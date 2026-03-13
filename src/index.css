@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --purple-dark: #050505;
+  --purple-primary: #111111;
+  --purple-light: #1a1a1a;
+  --purple-glow: #333333;
+  --gold-primary: #D4AF37;
+  --gold-light: #FFD700;
+  --gold-dark: #B8860B;
+  --white: #FFFFFF;
+  --gray-light: #F3F4F6;
+  --gray-dark: #1F2937;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--purple-dark);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--purple-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-light);
+}
+
+/* Selection */
+::selection {
+  background: var(--gold-primary);
+  color: var(--purple-dark);
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  min-height: 100vh;
+  padding: 100px 0;
+  position: relative;
+}
+
+/* Glow Effects */
+.glow {
+  text-shadow: 0 0 10px var(--gold-primary),
+               0 0 20px var(--gold-primary),
+               0 0 30px var(--gold-primary);
+}
+
+.glow-purple {
+  text-shadow: 0 0 10px var(--purple-light),
+               0 0 20px var(--purple-light),
+               0 0 30px var(--purple-light);
+}
