@@ -57,7 +57,7 @@ const Navigation = ({ scrollY }) => {
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
-          <span className="logo-text">JD</span>
+          <span className="logo-text">KRISH</span>
           <span className="logo-dot"></span>
         </motion.div>
 
